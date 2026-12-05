@@ -3,3 +3,5 @@ Allow: /
 
 User-agent: Googlebot
 Allow: /
+
+Sitemap: https://lorisberry.github.io/just-me/sitemap.xml
